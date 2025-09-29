@@ -1,0 +1,14 @@
+{
+    "$schema": "https://www.flowlauncher.com/schemas/plugin.schema.json",
+    
+    "ID": "01995b90-924f-74b4-bd83-0032776c7ce6",
+    "ActionKeyword": "skgm",
+    "Name": "Sikakugouma Kanji Input",
+    "Description": "A plugin helps you typing kanji in Sikakugouma (Four Corners Method).",
+    "Author": "camegone",
+    "Version": "0.0.0",
+    "Language": "python",
+    "Website": "https://example.com",
+    "IcoPath": "resource\\icon.png",
+    "ExecuteFileName": "main.py"
+}

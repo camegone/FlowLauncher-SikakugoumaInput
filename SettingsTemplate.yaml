@@ -1,0 +1,10 @@
+# https://www.flowlauncher.com/docs/#/json-rpc-settings
+#$schema: https://www.flowlauncher.com/schemas/settings-template.schema.json
+
+body:
+  - type: checkbox
+    attributes:
+      name: allow_fuzzy_search
+      label: Allow Fuzzy Search
+      description: Enable fuzzy Search with "-" (- will be treated as a wildcard that matches any numbers)
+      defaultValue: true

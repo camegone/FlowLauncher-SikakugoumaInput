@@ -1,0 +1,25 @@
+15:59:24 ERROR (launcher.py): cannot access local variable 'kanji_list' where it is not associated with a value
+Traceback (most recent call last):
+  File "C:\Users\camegone\AppData\Roaming\FlowLauncher\Plugins\SikakugoumaInput\lib\flox\launcher.py", line 41, in run
+    results = request_method(*request_parameters) or self._results
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\camegone\AppData\Roaming\FlowLauncher\Plugins\SikakugoumaInput\lib\flox\__init__.py", line 132, in _query
+    self.query(query)
+  File "C:\Users\camegone\AppData\Roaming\FlowLauncher\Plugins\SikakugoumaInput\plugin\sikakugouma_input.py", line 53, in query
+    if kanji_list is not None:
+       ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'kanji_list' where it is not associated with a value
+16:01:52 ERROR (launcher.py): 'SikakugoumaInput' object has no attribute '_dict_fuzzy'
+Traceback (most recent call last):
+  File "C:\Users\camegone\AppData\Roaming\FlowLauncher\Plugins\SikakugoumaInput\lib\flox\launcher.py", line 41, in run
+    results = request_method(*request_parameters) or self._results
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\camegone\AppData\Roaming\FlowLauncher\Plugins\SikakugoumaInput\lib\flox\__init__.py", line 132, in _query
+    self.query(query)
+  File "C:\Users\camegone\AppData\Roaming\FlowLauncher\Plugins\SikakugoumaInput\plugin\sikakugouma_input.py", line 50, in query
+    if query in self.get_dict_fuzzy():
+                ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\camegone\AppData\Roaming\FlowLauncher\Plugins\SikakugoumaInput\plugin\sikakugouma_input.py", line 28, in get_dict_fuzzy
+    if self._dict_fuzzy is None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'SikakugoumaInput' object has no attribute '_dict_fuzzy'
