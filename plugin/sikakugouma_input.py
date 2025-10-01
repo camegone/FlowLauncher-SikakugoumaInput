@@ -81,7 +81,7 @@ class SikakugoumaInput(Flox):
         else:
             self.add_item(
                 title = "Input (4 or 5 digit code => Kanji) or (Kanji => 5 digit code)",
-                subtitle = "Sikakugouma Input Method",
+                subtitle = "Sikakugouma Kanji Input Method",
                 icon = icon_path
                 )
         
